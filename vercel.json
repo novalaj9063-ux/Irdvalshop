@@ -28,6 +28,15 @@
         "APP_ENV": "production",
         "APP_DEBUG": "true",
         "APP_URL": "https://irdvalshop.vercel.app",
-        "ASSET_URL": "https://irdvalshop.vercel.app"
+        "ASSET_URL": "https://irdvalshop.vercel.app",
+        "APP_KEY": "base64:/MSNatV1nZcoOGjxoYbfIqkBqkpHvbikNpd0mEO33Wc=",
+        "CACHE_DRIVER": "array",
+        "SESSION_DRIVER": "cookie",
+        "LOG_CHANNEL": "stderr"
+    },
+    "build": {
+        "env": {
+            "APP_KEY": "base64:/MSNatV1nZcoOGjxoYbfIqkBqkpHvbikNpd0mEO33Wc="
+        }
     }
 }
